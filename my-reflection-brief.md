@@ -1,0 +1,1 @@
+Loop termination is decided in `claims_intake/loop.py::run`: the loop continues when `response.stop_reason == "tool_use"` and terminates when `response.stop_reason == "end_turn"`. This avoids the anti-pattern of parsing natural-language model text, or using a fixed iteration cap as the primary stopping condition.
